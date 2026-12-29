@@ -1,4 +1,5 @@
 package com.lms;
+import com.lms.modele.Categorie;
 
 import com.lms.modele.Adherent;
 import com.lms.modele.TypeAdherent;
@@ -80,4 +81,5 @@ public class Essai {
             System.out.println("[OK] " + nomTest + " -> " + e.getMessage());
         }
     }
+
 }
